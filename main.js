@@ -32,3 +32,8 @@ console.log(a--);
 
 console.log(a++);
 console.log(++a);
+
+let i =(30);
+let t =("30");
+
+console.log(i < t)
